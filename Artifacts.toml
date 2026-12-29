@@ -1,0 +1,160 @@
+[[liboqs_shim]]
+arch = "aarch64"
+git-tree-sha1 = "87fc357547fa4a545fb146e6ac584bb6f6df0d0e"
+os = "macos"
+
+    [[liboqs_shim.download]]
+    sha256 = "8c02871201c04da3bc88de658334d307b96598412fb9ee39a36aaafce0965678"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.aarch64-apple-darwin.tar.gz"
+[[liboqs_shim]]
+arch = "aarch64"
+git-tree-sha1 = "c8f20d5d1cb26611846cad53d69dbd44bde2977b"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "db961927f5bf9ad8a667f2d5932ed4bb5dae4a98203fb748427d48cf9eb1bb19"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.aarch64-linux-gnu.tar.gz"
+[[liboqs_shim]]
+arch = "aarch64"
+git-tree-sha1 = "74f3ae6f7212b04dd869d744ad692ea6683ce7e0"
+libc = "musl"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "11ad23e8e8a5bac73d01b7fa506588d4ac60a2e1e77126065c807d3602934039"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.aarch64-linux-musl.tar.gz"
+[[liboqs_shim]]
+arch = "aarch64"
+git-tree-sha1 = "5d62a2f52912145c1fe2a5708b799be8e733dafb"
+os = "freebsd"
+
+    [[liboqs_shim.download]]
+    sha256 = "eb5e69b2decdd3f527ef7058678680648d9d407ea91f62765313135748348ab3"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.aarch64-unknown-freebsd.tar.gz"
+[[liboqs_shim]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "cf951a6ba6774d4b72209f1d443108c480560d19"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "c82322c0c60fd02a021b9296710f63753a179d14e1c2c1fd32a182b7a2bd4269"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.armv6l-linux-gnueabihf.tar.gz"
+[[liboqs_shim]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "8cd9549a04227387da596cf7fd492c2c3d75bbce"
+libc = "musl"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "31f8c50f8182b835ba1eec696e83abfafd920918023855f5b9309044c69559ea"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.armv6l-linux-musleabihf.tar.gz"
+[[liboqs_shim]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "ba6d16d8dd72d994ce752def7a83e97306864940"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "37cf8f26223bccc45af3918f1321969e7cdea3c4d1ad5d2f93d1e69f1e6c8062"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.armv7l-linux-gnueabihf.tar.gz"
+[[liboqs_shim]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "bff1d036af4c1b1555cc37a72d3bd1d6035e6293"
+libc = "musl"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "b9a4ffef5404f5cc131bd1112ab2ab3e1ca4426c2c68be2366a71e95998a6b4a"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.armv7l-linux-musleabihf.tar.gz"
+[[liboqs_shim]]
+arch = "i686"
+git-tree-sha1 = "3b696adc8b2051c8c544dc002961c8e3a162afec"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "89234eb3031759cacc5a514e6c753ef81fd600326aec42723120a0d9d9933b2d"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.i686-linux-gnu.tar.gz"
+[[liboqs_shim]]
+arch = "i686"
+git-tree-sha1 = "e37094a3a387bd6bebff2574bb162dfb78220cb4"
+libc = "musl"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "9089fcaec80a5729bd2e0c8fb0f18de59d88bd34027ccf772a55bab24c71fc68"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.i686-linux-musl.tar.gz"
+[[liboqs_shim]]
+arch = "i686"
+git-tree-sha1 = "15a5c9fe331ea581510857129b535923ff48d21a"
+os = "windows"
+
+    [[liboqs_shim.download]]
+    sha256 = "e2b9c1aefc55cbb0bfa9c023c63bfcf45d303cdbbb072f3e2e63decc685046fa"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.i686-w64-mingw32.tar.gz"
+[[liboqs_shim]]
+arch = "powerpc64le"
+git-tree-sha1 = "645f8f3485b6d991d76007fdda2e767bd7d0b08a"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "3aef42fb926de1dcfdc454cd4369173c66326153dec7c8ff373b8751c4fddc68"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.powerpc64le-linux-gnu.tar.gz"
+[[liboqs_shim]]
+arch = "riscv64"
+git-tree-sha1 = "d299b092c42a2790526f8fa31ed88bde7dbe56c0"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "ceaa10799840b3eee0b7ec47cb4bbc9015bc6d890e08db3af8dd852cb4992165"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.riscv64-linux-gnu.tar.gz"
+[[liboqs_shim]]
+arch = "x86_64"
+git-tree-sha1 = "c09e7b07447185061ba6b11135e4eca33c1bc6c9"
+os = "macos"
+
+    [[liboqs_shim.download]]
+    sha256 = "e721495a43bc0db472b34610b1bca4981302caf058a8bf36dadf08be7f8366db"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.x86_64-apple-darwin.tar.gz"
+[[liboqs_shim]]
+arch = "x86_64"
+git-tree-sha1 = "212adad39888c8b0457d5c0ab837aeba300a5db2"
+libc = "glibc"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "927a6768f42b5ba780369896feedb5b1cf04e088ce95f3ee10b0dd5aed80abd0"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.x86_64-linux-gnu.tar.gz"
+[[liboqs_shim]]
+arch = "x86_64"
+git-tree-sha1 = "907df7de61920ee59052880f2a56f2f32778fdb2"
+libc = "musl"
+os = "linux"
+
+    [[liboqs_shim.download]]
+    sha256 = "7e6659cde7d962adb5f812d894f1059881681448572f0963a013a847868fd154"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.x86_64-linux-musl.tar.gz"
+[[liboqs_shim]]
+arch = "x86_64"
+git-tree-sha1 = "f026f34dd9a2f2bac884cce61c3fb8aed010832b"
+os = "freebsd"
+
+    [[liboqs_shim.download]]
+    sha256 = "695dc035ff6186b6b171cc656d4244be895e4e22c761c1015c64c8c53da79c84"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.x86_64-unknown-freebsd.tar.gz"
+[[liboqs_shim]]
+arch = "x86_64"
+git-tree-sha1 = "4707a95be1a4d41841a47727fef5021f01ac644e"
+os = "windows"
+
+    [[liboqs_shim.download]]
+    sha256 = "50fe69eac6a2ad40c0833e234b01da48a59dba4f11be20c73db6f0af502ef562"
+    url = "https://github.com/JuliaBinaryWrappers/liboqs_shim_jll.jl/releases/download/liboqs_shim-v0.1.0+0/liboqs_shim.v0.1.0.x86_64-w64-mingw32.tar.gz"
